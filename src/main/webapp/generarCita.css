@@ -1,0 +1,165 @@
+/* generarCita.css (Basado en tu estilo personalizado) */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+/* ========================================== FORMULARIO GENERAL ========================================= */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    /* Ajuste para el navbar fijo */
+    margin-top: 92px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: calc(100vh - 92px);
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+
+.titulo-Formulario {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    background-color: whitesmoke;
+    width: 100%;
+    display: block;
+    margin: 10px auto 40px auto;
+    border-radius: 5px;
+}
+
+.error-msg {
+    display: block;
+    background: crimson;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 10px 20px;
+    margin: -30px auto 20px auto;
+    text-align: center;
+    width: 97%;
+    box-shadow: 0 0 10px rgba(220, 20, 60, 0.5);
+}
+
+.form-container {
+    max-width: 550px;
+    width: 90%;
+    margin: 30px auto;
+    font-family: 'Poppins', sans-serif;
+    background: whitesmoke;
+    border-radius: 20px;
+    padding: 20px 40px;
+    position: relative;
+    z-index: 10;
+}
+
+/* -------------------------- FORMULARIO GRID (2 COLUMNAS) -------------------------- */
+
+.formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.formulario__grupo {
+    position: relative;
+    margin-bottom: 5px;
+}
+
+/* -------------------------- LABELS Y SELECTS -------------------------- */
+
+.label_select {
+    display: block;
+    font-weight: 700;
+    font-size: 0.75em;
+    padding: 0 5px;
+    color: rgba(0,0,0, 0.8);
+    margin-bottom: 5px;
+    font-style: italic; /* Consistencia con tu estilo */
+}
+
+/* -------------------------- INPUTS Y SELECTS -------------------------- */
+
+.formulario__input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    color: #000;
+    border-bottom: 1px solid rgba(0,0,0, 0.5);
+    padding: 5px 0;
+    transition: 0.3s ease all;
+}
+
+.formulario__input:focus {
+    border-bottom: 3px solid #0075FF;
+}
+
+/* Contenedor para mensajes de disponibilidad (debajo del campo de hora) */
+.formulario__grupo small {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* -------------------------- BOTÓN DE RESERVA -------------------------- */
+
+.formulario__grupo-btn-enviar {
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formulario__btn {
+    height: 45px;
+    width: 50%;
+    color: #fff;
+    font-weight: 500;
+    background-color: #000;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: .1s ease all;
+    font-size: 1em;
+    margin-top: 20px;
+}
+
+.formulario__btn:hover {
+    box-shadow: 3px 0px 30px rgba(163,163,163, 1);
+    background: #ec524c;
+}
+
+.formulario__btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+    background-color: #6c757d !important;
+}
+
+.tienes-cuenta {
+    grid-column: span 2;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+/* -------------------------- MEDIA QUERIES -------------------------- */
+
+@media screen and (max-width: 800px) {
+    .formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario__grupo-btn-enviar {
+        grid-column: 1;
+    }
+
+    .formulario__btn {
+        width: 100%;
+    }
+}

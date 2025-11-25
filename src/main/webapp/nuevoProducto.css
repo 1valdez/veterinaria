@@ -1,0 +1,74 @@
+/* ===== GLOBAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef1f4;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* ===== CONTENEDOR ===== */
+.container {
+    width: 50%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== FORM ===== */
+label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: block;
+    color: #34495e;
+}
+
+input[type="text"],
+input[type="number"],
+textarea,
+select,
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #cfd4d9;
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+}
+
+textarea {
+    resize: none;
+}
+
+/* ===== BOTONES ===== */
+.btn-primary {
+    background: #2980b9;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #1f6fa8;
+}
+
+.btn-secondary {
+    margin-left: 8px;
+    background: #7f8c8d;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.btn-secondary:hover {
+    background: #6c7a7a;
+}

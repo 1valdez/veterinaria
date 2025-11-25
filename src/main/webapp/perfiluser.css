@@ -1,0 +1,84 @@
+/*
+ * Archivo: perfiluser.css
+ * Base: Diseño Web Full-Screen y Estilo Personalizado (Poppins, Rotar)
+ */
+
+/* 1. RESET Y ESTRUCTURA BASE (Full Screen) */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Poppins', sans-serif; /* Usando la fuente de tu proyecto */
+    background-color: #f0f4f8; /* Fondo suave fuera del contenedor */
+}
+
+/* 2. CONTENEDOR PRINCIPAL DE LA PÁGINA */
+.profile-main-content {
+    /* El padding top compensa la altura del navbar fijo (bg-danger) */
+    padding-top: 80px; 
+    padding-bottom: 50px;
+    /* Las clases de Bootstrap container/row manejan el ancho y los bordes */
+}
+
+/* 3. TARJETA PRINCIPAL (El Panel Blanco - .profile-card) */
+.profile-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    /* Usando una sombra consistente con tu estilo */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); 
+    overflow: hidden;
+    width: 100%;
+}
+
+/* 4. ENCABEZADO DE BIENVENIDA (Barra Verde) */
+.header-vet {
+    background-color: #28a745; /* Verde veterinario */
+    color: white;
+    padding: 25px;
+    margin-bottom: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header-vet h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.header-vet .fa-3x {
+    font-size: 3rem;
+}
+
+/* 5. ESTILOS DE BOTONES DE ACCIÓN RÁPIDA (Consistencia con el estilo de botón) */
+.action-btn-group {
+    padding-top: 10px;
+}
+
+.action-btn-group a, 
+.action-btn-group form button {
+    margin-bottom: 10px;
+    width: 100%;
+    min-height: 48px; 
+    font-weight: 500;
+    transition: background 0.1s ease-in-out;
+}
+
+/* Estilo Hover (Simulando tu botón personalizado) */
+.action-btn-group form button:hover,
+.action-btn-group a:hover {
+    /* Usando el color de destaque de tu login/navbar */
+    background: #ec524c !important; 
+    color: white !important;
+    /* Sombra de mouseover */
+    box-shadow: 0 4px 10px rgba(236, 82, 76, 0.4); 
+    border-color: #ec524c !important;
+}
+
+/* 6. ESTILOS DE DATOS */
+.text-primary {
+    color: #441E82 !important; /* Usando un color más profundo para títulos */
+    font-weight: 600;
+}
+
+.border.rounded {
+    /* Un pequeño ajuste de borde para resaltar la caja de datos */
+    border: 1px solid #dee2e6 !important; 
+}

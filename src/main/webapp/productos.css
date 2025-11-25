@@ -1,0 +1,59 @@
+/* productos.css (Contiene estilos específicos para el catálogo) */
+
+/* 1. RESET Y ESTRUCTURA GENERAL */
+/* Asumimos que los estilos globales están en servicios.css o un archivo base */
+@import url('https://fonts.googleapis.com/css2?family=Asap:wght@800&family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@200&display=swap');
+
+/* 2. CONTENEDOR PRINCIPAL (Si existe un elemento <main>) */
+/* Aplicación del padding principal que solicitaste (30px arriba/abajo) */
+main {
+    padding: 30px 0;
+}
+
+/* 3. ESTILO DE TARJETAS Y COLUMNAS */
+
+.col {
+    /* Margen superior para separar las filas de productos */
+    margin-top: 25px;
+}
+
+.card {
+    /* Fondo que solicitaste para la tarjeta */
+    background-color: beige; 
+    border: none;
+}
+
+/* 4. ESTILOS DE CATÁLOGO ELEGANTES */
+
+.product-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border-radius: 10px;
+    /* Asegurar que el fondo beige de la tarjeta se aplique aquí si card ya está dentro */
+}
+
+.product-card:hover {
+    /* Efecto hover al pasar el ratón */
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.agotado {
+    /* Estilo para productos agotados */
+    opacity: 0.5; 
+    filter: grayscale(80%);
+}
+
+.stock-badge {
+    /* Posicionamiento del indicador de stock */
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.card-title {
+    font-family: 'Asap', sans-serif;
+    font-weight: 800;
+}

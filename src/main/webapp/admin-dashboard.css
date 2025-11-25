@@ -1,0 +1,73 @@
+/* admin-dashboard.css */
+
+body {
+    background-color: #f4f6f9; /* Fondo gris muy claro para el panel */
+    font-family: Arial, sans-serif;
+    padding-top: 80px; /* Espacio para el navbar fijo */
+}
+
+/* Títulos y Encabezados */
+h1 {
+    color: #dc3545 !important; /* Rojo de tu navbar/énfasis */
+    font-weight: 700;
+}
+
+.lead {
+    color: #6c757d;
+}
+
+/* Estilo de Tarjetas de Gestión */
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* Sombra al pasar el ratón */
+}
+
+.card-title {
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 1.25rem;
+}
+
+/* Colores y Iconografía */
+.card-body i {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+/* Estilos de Botones por Tipo de Tarea (Colores usados en el JSP) */
+.btn-warning { /* Reservas */
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #343a40;
+    font-weight: bold;
+}
+.btn-info { /* Clientes */
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: white;
+    font-weight: bold;
+}
+.btn-success { /* Productos */
+    background-color: #28a745;
+    border-color: #28a745;
+    color: white;
+    font-weight: bold;
+}
+.btn-secondary { /* Veterinarios */
+    background-color: #6c757d;
+    border-color: #6c757d;
+    color: white;
+    font-weight: bold;
+}
+
+/* Ajuste específico para el contenedor de grid (Bootstrap g-4 crea el gap) */
+.row.g-4 {
+    margin-top: 20px;
+}

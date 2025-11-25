@@ -1,0 +1,45 @@
+body {
+    background: #f5f7fa;
+}
+
+.card-main {
+    border-radius: 12px;
+    padding: 25px;
+    background: #ffffff;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+h2 {
+    font-weight: bold;
+}
+
+table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background: #007bff !important;
+    color: white !important;
+}
+
+tbody tr:hover {
+    background: #e9f3ff !important;
+    transition: 0.2s ease-in-out;
+}
+
+.btn-danger {
+    border-radius: 6px;
+}
+
+.btn-back {
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+.empty-msg {
+    text-align: center;
+    padding: 30px;
+    font-size: 18px;
+    color: #777;
+}

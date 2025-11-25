@@ -1,0 +1,133 @@
+@charset "utf-8";
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #eef1f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #004aad;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1.8em;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    padding: 25px;
+}
+
+.descripcion p {
+    color: #444;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.95em;
+}
+
+th {
+    background-color: #004aad;
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f4f7fb;
+}
+
+tr:hover {
+    background-color: #e1ecff;
+}
+
+/* --- Contenedor de botones --- */
+td.acciones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* --- Botones generales --- */
+.btn {
+    border: none;
+    border-radius: 6px;
+    padding: 8px 15px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.9em;
+    transition: all 0.25s ease;
+}
+
+/* --- Botón Editar --- */
+.btn.editar {
+    background-color: #28a745;
+}
+
+.btn.editar:hover {
+    background-color: #218838;
+    transform: scale(1.08);
+}
+
+/* --- Botón Eliminar --- */
+.btn.eliminar {
+    background-color: #dc3545;
+}
+
+.btn.eliminar:hover {
+    background-color: #b52a38;
+    transform: scale(1.08);
+}
+
+/* Estructura del header */
+.encabezado {
+    display: flex;
+    justify-content: space-between; /* título a la izquierda, botón a la derecha */
+    align-items: center;
+    background-color: #1a1a1a;
+    color: white;
+    padding: 15px 40px;
+    border-bottom: 3px solid #2ecc71;
+}
+
+/* Título del header */
+.encabezado h1 {
+    font-size: 1.6rem;
+    margin: 0;
+    font-weight: 600;
+}
+
+/* Botón de cerrar sesión */
+.btn-cerrar-sesion {
+    background-color: #e74c3c;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-cerrar-sesion:hover {
+    background-color: #c0392b;
+    transform: scale(1.05);
+}
